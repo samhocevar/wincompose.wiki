@@ -1,4 +1,4 @@
-Here is an example entry for the sequence ⎄ Compose t f:
+Here is an example entry for the sequence <kbd>⎄ Compose</kbd> <kbd>t</kbd> <kbd>f</kbd>:
 
     <Multi_key> <t> <f>  :  "(ﾉಥ益ಥ）ﾉ ┻━┻"      # Table flip
 The `<Multi_key>` part is a standard name for the compose key. The double quotes `"` are necessary. The part starting with `#` is an optional comment and is ignored.
